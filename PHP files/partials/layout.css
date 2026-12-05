@@ -1,0 +1,435 @@
+/* Navbar Styling */
+.navbar {
+    background-color: #000 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    
+}
+
+.navbar-nav .nav-link {
+    color: #fff !important;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #1976D2 !important;
+    border-bottom: 1px solid #1976D2; /* Smoothly reveals the bottom border */
+}
+
+.navbar-dark .navbar-nav .nav-link.dropdown-toggle {
+    background-color: rgba(0, 0, 0, 0.55) !important;
+    color: #fff !important;
+    border-radius: 6px;
+    /* padding: 7px 12px; */
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link.dropdown-toggle:hover {
+    color: #1976D2 !important;
+}
+
+
+footer .dropdown-toggle.text-white.footer-link,
+footer .dropdown-toggle.text-white {
+    
+    color: #fff !important;
+    border-radius: 6px;
+    padding: 7px 12px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+footer a:hover, footer .dropdown-toggle.text-white.footer-link:hover,
+footer .dropdown-toggle.text-white:hover {
+    color: #1976D2 !important;
+}
+.navbar-brand {
+    color: #fff !important;
+    font-weight: 700;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #212122 !important;
+    color: #fff !important;
+    margin-top: 40px;
+    padding: 20px 0; /* Added padding for breathing room */
+}
+
+/* Flexbox wrapper to align elements nicely */
+.footer-container {
+    display: flex;
+    justify-content: space-between; /* Spaces elements out evenly */
+    align-items: center;        /* Centers items perfectly on the vertical axis */
+    max-width: 1200px;          /* Matches typical container layout widths */
+    margin: 0 auto;
+    padding: 0 15px;
+    flex-wrap: wrap;            /* Ensures responsiveness on smaller screens */
+    gap: 15px;
+}
+
+footer .d-flex.flex-wrap.justify-content-center.align-items-center.mb-4 {
+    flex-wrap: wrap !important;
+    justify-content: center;
+}
+
+footer .d-flex.flex-wrap.justify-content-center.align-items-center.mb-4 > div {
+    flex: 0 0 auto;
+}
+
+@media (max-width: 768px) {
+    footer .d-flex.flex-wrap.justify-content-center.align-items-center.mb-4 {
+    /* Stack items vertically and center them */
+    flex-direction: column;
+    align-items: center;
+  }
+
+  footer .d-flex.flex-wrap.justify-content-center.align-items-center.mb-4 > div {
+    flex: 0 0 100%;
+    max-width: 100%;
+    text-align: center;
+    margin: 6px 0; /* small vertical spacing between rows */
+  }
+
+  /* Ensure headings and link blocks center their content */
+  footer .d-flex.flex-wrap.justify-content-center.align-items-center.mb-4 > div h6 {
+    margin: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  footer a {
+    white-space: normal;
+  }
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+    padding-bottom: 4px;        /* Space between text and the bottom border */
+    border-bottom: 2px solid transparent; /* Prevents text jumping on hover */
+    transition:  0.3s ease;
+    white-space: nowrap;
+}
+
+footer a:hover {
+    text-decoration: none;
+    border-bottom: 2px solid #1976D2; /* Smoothly reveals the bottom border */
+}
+
+.dropdown-menu {
+    background: rgba(33, 33, 34, 0.95) !important;
+    border: 1px solid #444 !important;
+}
+
+/* Prevent layout break from very long words/strings in threads, comments, replies, modals and textareas */
+.jumbotron h1,
+.jumbotron .lead,
+.media-body,
+.media-body p,
+.modal-body,
+.dropdown-menu .dropdown-item,
+.reply-content,
+.comment-content,
+.list-group-item h5,
+.list-group-item p,
+.list-group-item > div:first-child,
+.list-group-item > div:first-child h5,
+.list-group-item > div:first-child p {
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: normal; /* allow wrapping */
+}
+
+.list-group-item {
+  flex-wrap: wrap;
+}
+
+.list-group-item > div:first-child {
+  flex: 1 1 0;
+  min-width: 0; /* allow flex child to shrink and wrap content */
+}
+
+.list-group-item > div:last-child {
+  flex: 0 0 auto;
+}
+
+/* Ensure textareas wrap and don't create horizontal scrollbars */
+textarea.form-control,
+textarea.form-control[rows],
+.form-control {
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
+  word-break: break-word;
+  white-space: pre-wrap; /* preserve newlines while wrapping long words */
+}
+
+.dropdown-menu .dropdown-item {
+    color: #fff !important;
+    background: transparent !important;
+}
+
+.dropdown-menu .dropdown-item:hover,
+.dropdown-menu .dropdown-item:focus {
+    background: rgba(0, 0, 0, 0.85) !important;
+    color: #fff !important;
+}
+
+
+/* Button Styling */
+.btn-warning,
+.btn-warning:focus,
+.btn-warning:active,
+.btn-warning.active {
+    background: linear-gradient(135deg, #1976D2, #00897B, #000) !important;
+    border-color: transparent !important;
+    color: #fff !important;
+    box-shadow: none !important;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+    background: linear-gradient(135deg, #00897B, #1976D2, #000) !important;
+    color: #fff !important;
+}
+
+.btn-primary {
+    background: #1976D2 !important;
+    border-color: #1976D2 !important;
+}
+
+.btn-primary:hover {
+    background: #00897B !important;
+    border-color: #00897B !important;
+}
+
+/* User Profile Gradient */
+.user-profile {
+  width: 131px;
+  height: 51px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background: linear-gradient(
+    to bottom right,
+    #1976D2 0%,
+    rgba(0, 151, 123, 0.25) 45%,
+    rgba(0, 0, 0, 0.18) 100%
+  );
+  background-color: rgba(25, 118, 210, 0.18);
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+}
+
+.user-profile:hover,
+.user-profile:focus {
+  background: linear-gradient(
+    to bottom right,
+    #00897B 0%,
+    #1976D2 70%,
+    #000 100%
+  );
+  box-shadow: 0 0 15px rgba(25, 118, 210, 0.35);
+  outline: none;
+}
+
+.user-profile-inner {
+  width: 127px;
+  height: 47px;
+  border-radius: 13px;
+  background-color: #1a1a1a;
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  gap: 15px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.user-profile-inner svg {
+  width: 23px;
+  height: 23px; 
+  fill: #fff;
+}
+
+.user-profile-inner p {
+  margin: 0; 
+}
+  
+.profile-pic {
+  transition: transform 0.2s ease-in-out;
+}
+.profile-pic:hover {
+  transform: scale(1.2);
+}
+
+.user-content {
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.comment-display {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  min-height: 160px;
+  resize: vertical;
+  overflow-x: hidden;
+  overflow-y: auto;
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.modal-body .comment-display {
+  width: 100% !important;
+  min-width: 0;
+  min-height: 240px;
+  margin: 0;
+  padding: 0.75rem;
+  white-space: pre-wrap !important;
+}
+
+/* Search Form style */
+.form {
+  --input-text-color: #fff;
+  --input-bg-color: #283542;
+  --focus-input-bg-color: transparent;
+  --text-color: #949faa;
+  --active-color: #1b9bee;
+  --width-of-input: 220px; 
+  --inline-padding-of-input: 1.5em; 
+}
+
+.form {
+  font-size: 0.9rem;
+  display: flex;
+  width: var(--width-of-input);
+  position: relative;
+  isolation: isolate;
+}
+
+.fancy-bg {
+  position: absolute;
+  width: 100%;
+  inset: 0;
+  background: var(--input-bg-color);
+  border-radius: 30px;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
+label {
+  width: 100%;
+  padding-top: 0.8em; 
+  padding-left: 0.8em;
+  padding-right: 0.8em;
+  height: auto; 
+  display: flex;
+  align-items: center; 
+}
+
+.search-container {
+  position: relative;
+  width: 100%;
+}
+
+.search,
+.close-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.search {
+  fill: var(--text-color);
+  left: var(--inline-padding-of-input);
+  display: flex;
+  align-items: center; 
+}
+
+svg {
+  width: 18px; 
+  display: block;
+}
+
+.close-btn {
+  border: none;
+  right: var(--inline-padding-of-input);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  padding: 0.2em; 
+  width: 22px; 
+  height: 22px;
+  border-radius: 50%;
+  background: var(--active-color);
+  opacity: 0;
+  visibility: hidden;
+}
+
+.input {
+  color: var(--input-text-color);
+  width: 100%;
+  padding-block: 0.5em; 
+  padding-inline-start: calc(var(--inline-padding-of-input) + 25px); 
+  background: none;
+  border: none;
+  height: auto; 
+  font-size: 1rem; 
+}
+
+.input:focus {
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-color);
+}
+
+.input:focus ~ .fancy-bg {
+  border: 1px solid var(--active-color);
+  background: var(--focus-input-bg-color);
+}
+
+.input:focus ~ .search {
+  fill: var(--active-color);
+}
+
+.input:valid ~ .close-btn {
+  opacity: 1;
+  visibility: visible;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-transition: "color 9999s ease-out, background-color 9999s ease-out";
+  -webkit-transition-delay: 9999s;
+}
+
+.search {
+  background: none;
+}
+
+.search-button {
+  background: transparent;
+  border: none;
+  padding: 0; 
+  display: flex; 
+  align-items: center;
+  justify-content: center;
+  height: 100%; 
+  width: auto; 
+}
+
+svg { 
+  background: none;
+}
